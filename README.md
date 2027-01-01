@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | 1 | [TCP/UDP, IP, 포트](day01-tcp-udp-ip-port.md) | `netstat`으로 열린 포트와 연결 상태 보기 | ✅ | 2026-12-30 |
 | 2 | [DNS](day02-dns.md) | `nslookup`으로 레코드와 TTL 보기 | ✅ | 2026-12-31 |
-| 3 | HTTP/HTTPS | `curl -v`로 요청, 응답, TLS 연결 보기 | ⬜ |  |
+| 3 | [HTTP/HTTPS](day03-http-https.md) | `curl -v`로 요청, 응답, TLS 연결 보기 | ✅ | 2027-01-02 |
 | 4 | 로드밸런싱 | 요청이 서버로 나뉘는 흐름을 그림으로 정리 | ⬜ |  |
 | 5 | Linux: 프로세스, 권한 | `ps`, `top`, `chmod` | ⬜ |  |
 | 6 | Linux: 로그, 장애 확인 순서 | `journalctl`, `tail`, `grep` | ⬜ |  |
